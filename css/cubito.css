@@ -1,0 +1,79 @@
+.contenedor {
+    position: fixed;
+    z-index: -1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.cubo {
+    width: 700px;
+    height: 700px;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: giratorio 5s infinite linear;
+}
+
+.lado {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: transparent;
+    border: 5px solid #ffffff;
+    
+}
+
+.lado-1 {
+    background-color: #ff00006b;
+    transform: translateZ(350px);
+}
+
+.lado-2 {
+    background-color: #00ff006f; 
+    transform: rotateY(180deg) translateZ(350px);
+}
+
+
+.lado-3 {
+    background-color: #0000ff60; 
+    transform: rotateY(90deg) translateZ(350px);
+}
+
+.lado-4 {
+    background-color: #ffff0057; 
+    transform: rotateY(-90deg) translateZ(350px);
+}
+
+
+.lado-5 {
+    background-color: #ffa6006b; 
+    transform: rotateX(90deg) translateZ(350px);
+}
+
+.lado-6 {
+    background-color: #00ffff80; 
+    transform: rotateX(-90deg) translateZ(350px);
+}
+
+
+@keyframes giratorio {
+    0% {
+        transform: rotateX(0deg) rotateY(0deg);
+    }
+    100% {
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+
+/*****fade in en los cubos********/
+@keyframes fadeInOut{
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}

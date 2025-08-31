@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #ffffff;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+/************toggle************/
+#contenedor-toggle{
+    background-color: #ffff;
+    position: fixed;
+    width: 80px;
+    height: 40px;
+    box-shadow: inset 4px 4px 6px #cecece,
+                inset -4px -4px 6px #ffff;
+    margin-top: 45px;
+    margin-left: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    z-index: 4;
+}
+
+
+
+.toggle{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    transform: scale(.7);
+    background-color: linear-gradient(145deg, #d8d8d8, #ffff);
+    border-radius: 25px;
+    box-shadow: inset 4px 4px 6px #cecece,
+                inset -4px -4px 6px #ffff;
+    z-index: 4;
+
+}
+
+#contenedor-toggle.active .toggle{
+    left: 40px;
+}
+body.active{
+    background-color: #000;
+}
+
+
+video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-size: contain;
+    z-index: 0;
+    opacity: 0.33;
+    
+}
+.card-card{
+    width: 100%;
+    display: flex;
+    padding: 0.33;
+    flex-wrap: wrap;
+}
+.card{
+    margin: auto;
+    margin-top: 150px;
+    width: 450px;
+    height: 500px;
+    background-color: #50b;
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px #50b;
+    padding: 15px;
+    border: 0px solid #fff;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    z-index: 2;
+    
+}
+
+.card:hover{
+    background-color: #fff;
+    box-shadow: 0px 0px 50px #ffffff;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    transform: scale(1.2);
+}
+.borde-img{
+    max-width: 100px;
+    height: 100px;
+    margin: auto;
+}
+.img-card{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    margin-top: 20px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.borde-cita{
+    background-color: #79fa;
+    margin: auto;
+    margin-top: 10px;
+    max-width:100%;
+    height: 270px;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: background-color 0.3s;
+
+}
+.borde-cita:hover{
+    background-color: #000000;
+}
+/*******************card2**********************/
+.card2{
+    margin: auto;
+    margin-top: 150px;
+    width: 450px;
+    height: 500px;
+    background-color: #a00;
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px #f00;
+    padding: 15px;
+    border: 0px solid #fff;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    z-index: 1;
+}
+.card2:hover{
+    background-color: #fff;
+    box-shadow: 0px 0px 50px #ffffff;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    transform: scale(1.2);
+}
+.borde-img2{
+    max-width: 100px;
+    height: 100px;
+    margin: auto;
+}
+.img-card2{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    margin-top: 20px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.borde-cita2{
+    background-color: #f05;
+    margin: auto;
+    margin-top: 10px;
+    max-width:100%;
+    height: 270px;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: background-color 0.3s;
+
+}
+.borde-cita2:hover{
+    background-color: #000000;
+}
+/**************************************************/
+.nombre{
+    margin-top: 25px;
+    font-size: 35px;
+    text-align: center;
+    font-style: oblique;
+    font-family: impact;
+    
+}
+.subtitulo{
+    font-family: Impact;
+    margin-top: 0;
+    font-size: 35px;
+    color: #ffffff;
+
+}
+.texto{
+    max-width: 400px;
+    margin: auto;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 27.5px;
+    color: #ffffff;
+}
+.etiqueta a{
+    width: 120px;
+    background-color: #ffda23;
+    text-decoration: none;
+    color: #fff;
+    font-family: sans-serif;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+.etiqueta:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+/********************************************************/
+.recuadro-video{
+    width: 100%;
+    height:350px ;
+    margin-top: 150px;
+    background-color: #000;
+    z-index: 1;
+    
+}
+
+.recuadro{
+    z-index: 1;
+    width: 100%;
+    height: 350px;
+    opacity: 0;
+
+}
+/********************video youtube********************/
+.card-card-youtube{
+    width: 100%;
+}
+
+.card-youtube{
+    margin: auto;
+    margin-top: 150px;
+    max-width: 720px;
+    height: 400px;
+    background-color: #000;
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px #000;
+    padding: 15px;
+    border: 0px solid #fff;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    z-index: 1;
+    
+}
+.card-youtube:hover{
+    background-color: #000;
+    box-shadow: 0px 0px 50px #000;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    transform: scale(1.1);
+}
+/********************card redes********************/
+.card-redes{
+    margin: auto;
+    margin-top: 150px;
+    max-width: 1280px;
+    height: 615px;
+    background-color: #000;
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px #000;
+    padding: 15px;
+    border: 0px solid #fff;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    z-index: 1;
+    
+}
+.card-redes:hover{
+    background-color: #000;
+    box-shadow: 0px 0px 50px #000;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    transform: scale(1.1);
+}
+/*******************Diseño del reloj********************/
+.clock{
+    width: 100%;
+    font-family: impact;
+    font-weight: bold;
+    font-size: 100px;
+    padding: 5px 30px;
+    color: #ffffff;
+    z-index: 1;
+    background-color: #0000005a;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/**********************buscanos.php************************/
+
+.background-video-socialmedia{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+.video-socialmedia{
+    object-fit: cover;
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.container-socialmedia{
+    margin-top: -600px;
+    width: 100%;
+    height: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+.card-socialmedia{
+
+    width: 60%;
+    height: 100%;
+    padding: 5px;
+    background-color: #ffffff80;
+    border-radius: 20px;
+    border: 1px solid #00000085;
+    position: relative;
+    z-index: 1;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    font-size: 20px;
+    position: relative;
+
+}
+.icon-link{
+    color: #000000;
+    z-index: 2;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-decoration: none;
+
+}
+
